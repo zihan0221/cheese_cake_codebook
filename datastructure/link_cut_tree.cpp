@@ -1,106 +1,84 @@
-struct Splay {
-  static Splay nil, mem[MEM], *pmem;
-  Splay *ch[2], *f;
-  int val, rev, size;
-  Splay (int _val=-1) : val(_val), rev(0), size(1)
-  { f = ch[0] = ch[1] = &nil; }
-  bool isr()
-  { return f->ch[0] != this && f->ch[1] != this; }
-  int dir()
-  { return f->ch[0] == this ? 0 : 1; }
-  void setCh(Splay *c, int d){
-    ch[d] = c;
-    if (c != &nil) c->f = this;
-    pull();
-  }
-  void push(){
-    if( !rev ) return;
-    swap(ch[0], ch[1]);
-    if (ch[0] != &nil) ch[0]->rev ^= 1;
-    if (ch[1] != &nil) ch[1]->rev ^= 1;
-    rev=0;
-  }
-  void pull(){
-    size = ch[0]->size + ch[1]->size + 1;
-    if (ch[0] != &nil) ch[0]->f = this;
-    if (ch[1] != &nil) ch[1]->f = this;
-  }
-} Splay::nil, Splay::mem[MEM], *Splay::pmem = Splay::mem;
-Splay *nil = &Splay::nil;
-void rotate(Splay *x){
-  Splay *p = x->f;
-  int d = x->dir();
-  if (!p->isr()) p->f->setCh(x, p->dir());
-  else x->f = p->f;
-	p->setCh(x->ch[!d], d);
-  x->setCh(p, !d);
-	p->pull(); x->pull();
+#define N 200005
+int pa[N], ch[N][2], a[N], val[N], st[N];
+bool rev_tag[N];
+bool nroot(int x){
+    return ch[pa[x]][0] == x || ch[pa[x]][1] == x;
 }
-vector<Splay*> splayVec;
-void splay(Splay *x){
-  splayVec.clear();
-  for (Splay *q=x;; q=q->f){
-    splayVec.push_back(q);
-    if (q->isr()) break;
-  }
-  reverse(begin(splayVec), end(splayVec));
-  for (auto it : splayVec) it->push();
-  while (!x->isr()) {
-    if (x->f->isr()) rotate(x);
-    else if (x->dir()==x->f->dir())
-      rotate(x->f),rotate(x);
-    else rotate(x),rotate(x);
-  }
+void pull(int x){
+    val[x] = val[lpos] ^ val[rpos] ^ a[x];
 }
-int id(Splay *x) { return x - Splay::mem + 1; }
-Splay* access(Splay *x){
-  Splay *q = nil;
-  for (;x!=nil;x=x->f){
+void rev(int x){
+    swap(lpos, rpos);
+    rev_tag[x] ^= 1;
+}
+void push(int x){
+    if(rev_tag[x]){
+        if(lpos) rev(lpos);
+        if(rpos) rev(rpos);
+        rev_tag[x] = 0;
+    }
+}
+void rotate(int x){
+    int fa = pa[x], gfa = pa[fa], isright = ch[fa][1] == x, c = ch[x][!isright];
+    if(nroot(fa)) ch[gfa][ch[gfa][1] == fa] = x;
+    ch[x][!isright] = fa;
+    ch[fa][isright] = c;
+    if(c) pa[c] = fa;
+    pa[fa] = x;
+    pa[x] = gfa;
+    pull(fa);
+}
+void splay(int x){
+    int cur = x, it = 0, fa, gfa;
+    st[++it] = cur;
+    while(nroot(cur)){
+        st[++it] = pa[cur];
+        cur = pa[cur];
+    }
+    while(it) push(st[it--]);
+    while(nroot(x)){
+        fa = pa[x];
+        gfa = pa[fa];
+        if(nroot(fa)) rotate((ch[fa][0] == x) ^ (ch[gfa][0] == fa) ? x : fa);
+        rotate(x);
+    }
+    pull(x);
+}
+void access(int x){
+    for(int c = 0; x; x = pa[c = x]){
+        splay(x);
+        rpos = c;
+        pull(x);
+    }
+}
+void makeroot(int x){
+    access(x);
     splay(x);
-    x->setCh(q, 1);
-    q = x;
-  }
-  return q;
+    rev(x);
 }
-void chroot(Splay *x){
-  access(x);
-  splay(x);
-  x->rev ^= 1;
-  x->push(); x->pull();
+int findroot(int x){
+    access(x);
+    splay(x);
+    while(lpos){
+        push(x);
+        x = lpos;
+    }
+    splay(x);
+    return x;
 }
-void link(Splay *x, Splay *y){
-  access(x);
-  splay(x);
-  chroot(y);
-  x->setCh(y, 1);
+void split(int x, int y){
+    makeroot(x);
+    access(y);
+    splay(y);
 }
-void cut_p(Splay *y) {
-  access(y);
-  splay(y);
-  y->push();
-  y->ch[0] = y->ch[0]->f = nil;
+void link(int x, int y){
+    makeroot(x);
+    if(findroot(y) != x) pa[x] = y;
 }
-void cut(Splay *x, Splay *y){
-  chroot(x);
-  cut_p(y);
-}
-Splay* get_root(Splay *x) {
-  access(x);
-  splay(x);
-  for(; x->ch[0] != nil; x = x->ch[0])
-    x->push();
-  splay(x);
-  return x;
-}
-bool conn(Splay *x, Splay *y) {
-  x = get_root(x);
-  y = get_root(y);
-  return x == y;
-}
-Splay* lca(Splay *x, Splay *y) {
-  access(x);
-  access(y);
-  splay(x);
-  if (x->f == nil) return x;
-  else return x->f;
+void cut(int x, int y){
+    makeroot(x);
+    if(findroot(y) == x && pa[y] == x && !ch[y][0]){
+        pa[y] = rpos = 0;
+        pull(x);
+    }
 }

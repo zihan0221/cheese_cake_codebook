@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.5.3)  7 OCT 2026 11:04
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.5.3)  25 NOV 2026 13:47
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -841,161 +841,146 @@ Package fancyhdr Warning: \footskip is too small (0.0pt):
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[2]) (./datastructure/seg_tree.cpp) (./flow/dinic.cpp
+[2]) (./datastructure/seg_tree.cpp) (./datastructure/link_cut_tree.cpp
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[3]) (./flow/hungarian.cpp) (./flow/km.cpp) (./flow/mcmf.cpp
+[3]) (./flow/dinic.cpp) (./flow/hungarian.cpp) (./flow/km.cpp
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[4]) (./geometry/pt_declare.cpp) (./geometry/area_of_rect.cpp)
-(./geometry/closest_pair_of_points.cpp
+[4]) (./flow/mcmf.cpp) (./geometry/pt_declare.cpp
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[5]) (./geometry/convex_hull.cpp) (./geometry/intersection_of_two_lines.cpp)
-(./geometry/intersection_of_two_segments.cpp)
-(./geometry/intersection_of_two_segments.cpp) (./geometry/li_chao_seg_tree.cpp
+[5]) (./geometry/area_of_rect.cpp) (./geometry/closest_pair_of_points.cpp)
+(./geometry/convex_hull.cpp) (./geometry/intersection_of_two_lines.cpp
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[6]) (./geometry/minimal_circle.cpp) (./geometry/minimal_ball.cpp)
-(./geometry/rotating_caliper.cpp) (./geometry/CircleCover.cpp
+[6]) (./geometry/intersection_of_two_segments.cpp)
+(./geometry/intersection_of_two_segments.cpp) (./geometry/li_chao_seg_tree.cpp)
+(./geometry/minimal_circle.cpp) (./geometry/minimal_ball.cpp
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[7]) (./geometry/Half_plane_intersection.cpp) (./geometry/polyUnion.cpp)
-(./graph/DSUonTree.cpp
+[7]) (./geometry/rotating_caliper.cpp) (./geometry/CircleCover.cpp)
+(./geometry/Half_plane_intersection.cpp
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[8]) (./graph/bcc.cpp) (./graph/centroid_decom.cpp)
-(./graph/Heavy_light_decomposition.cpp
+[8]) (./geometry/polyUnion.cpp) (./graph/DSUonTree.cpp) (./graph/bcc.cpp)
+(./graph/centroid_decom.cpp
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[9]) (./graph/euler_path.cpp) (./graph/maximal_clique.cpp)
-(./graph/maximum_clique.cpp
+[9]) (./graph/Heavy_light_decomposition.cpp) (./graph/euler_path.cpp
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[10]) (./graph/scc.cpp) (./graph/spfa.cpp) (./graph/domainTree.cpp
+[10]) (./graph/maximal_clique.cpp) (./graph/maximum_clique.cpp)
+(./graph/scc.cpp)
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[11]) (./graph/ManhattanMST.cpp) (./graph/twoSAT.tex)
-(./graph/system_of_differences.tex) (./graph/conclusion.tex
+[11] (./graph/spfa.cpp) (./graph/domainTree.cpp) (./graph/ManhattanMST.cpp)
+(./graph/twoSAT.tex) (./graph/system_of_differences.tex)
+(./graph/conclusion.tex
 Underfull \hbox (badness 10000) in paragraph at lines 2--11
 
  []
 
 
+Package fancyhdr Warning: \footskip is too small (0.0pt): 
+(fancyhdr)                Make it at least 3.60004pt, for example:
+(fancyhdr)                \setlength{\footskip}{3.60004pt}.
+
+[12]
 Underfull \hbox (badness 10000) in paragraph at lines 11--23
 
  []
 
-) (./math/discrete_sqrt.cpp) (./math/excrt.cpp)
+) (./math/discrete_sqrt.cpp) (./math/excrt.cpp) (./math/exgcd.cpp)
+(./math/fft.cpp)
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[12] (./math/exgcd.cpp) (./math/fft.cpp) (./math/gaussian_elim.cpp)
-(./math/josephus.cpp) (./math/miller_rabin.cpp) (./math/ntt.cpp
+[13] (./math/gaussian_elim.cpp) (./math/josephus.cpp) (./math/miller_rabin.cpp)
+(./math/ntt.cpp) (./math/pollard_rho.cpp) (./math/primes.cpp
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[13]) (./math/pollard_rho.cpp) (./math/primes.cpp) (./math/phi.cpp)
-(./math/matrix_fast_pow.cpp) (./math/math_theorem.tex
+[14]) (./math/phi.cpp) (./math/matrix_fast_pow.cpp) (./math/math_theorem.tex
 
 Package amsmath Warning: Foreign command \atopwithdelims;
 (amsmath)                \frac or \genfrac should be used instead
 (amsmath)                 on input line 13.
 
+) (./string/kmp.cpp
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[14]) (./string/kmp.cpp) (./string/manacher.cpp) (./string/pal_tree.cpp)
-(./string/sa.cpp
+[15]) (./string/manacher.cpp) (./string/pal_tree.cpp) (./string/sa.cpp)
+(./string/sam.cpp
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[15]) (./string/sam.cpp) (./string/tree_hash.cpp) (./string/trie.cpp)
+[16]) (./string/tree_hash.cpp) (./string/trie.cpp) (./string/z_value.cpp)
+(./string/minrotation.cpp) (./dp/digit.cpp) (./dp/sos.cpp) (./dp/p_median.cpp
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[16] (./string/z_value.cpp) (./string/minrotation.cpp) (./dp/digit.cpp)
-(./dp/sos.cpp) (./dp/p_median.cpp) (./dp/enumerate_subset.cpp)
-(./other/black_magic.cpp)
+[17]) (./dp/enumerate_subset.cpp) (./dp/hanging_line.cpp)
+(./other/black_magic.cpp) (./other/modifyMos.cpp
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-Package fancyhdr Warning: \footskip is too small (0.0pt): 
-(fancyhdr)                Make it at least 3.60004pt, for example:
-(fancyhdr)                \setlength{\footskip}{3.60004pt}.
-
-[17]
-Overfull \hbox (265.0885pt too wide) in paragraph at lines 412--413
-[][] 
- []
-
-
-Overfull \hbox (265.0885pt too wide) in paragraph at lines 423--424
-[][] 
- []
 
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[18]
-Overfull \hbox (265.0885pt too wide) in paragraph at lines 440--441
-[][] 
- []
-
-
-Overfull \hbox (265.0885pt too wide) in paragraph at lines 451--454
-[][]
- []
-
+[18])
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
 [19]
-Overfull \hbox (265.0885pt too wide) in paragraph at lines 467--468
+Overfull \hbox (265.0885pt too wide) in paragraph at lines 416--417
 [][] 
  []
 
 
-Overfull \hbox (265.0885pt too wide) in paragraph at lines 478--479
+Overfull \hbox (265.0885pt too wide) in paragraph at lines 427--428
 [][] 
  []
 
@@ -1005,13 +990,13 @@ Package fancyhdr Warning: \footskip is too small (0.0pt):
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
 [20]
-Overfull \hbox (265.0885pt too wide) in paragraph at lines 495--496
+Overfull \hbox (265.0885pt too wide) in paragraph at lines 444--445
 [][] 
  []
 
 
-Overfull \hbox (265.0885pt too wide) in paragraph at lines 506--507
-[][] 
+Overfull \hbox (265.0885pt too wide) in paragraph at lines 455--458
+[][]
  []
 
 
@@ -1020,12 +1005,12 @@ Package fancyhdr Warning: \footskip is too small (0.0pt):
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
 [21]
-Overfull \hbox (265.0885pt too wide) in paragraph at lines 523--524
+Overfull \hbox (265.0885pt too wide) in paragraph at lines 471--472
 [][] 
  []
 
 
-Overfull \hbox (265.0885pt too wide) in paragraph at lines 534--535
+Overfull \hbox (265.0885pt too wide) in paragraph at lines 482--483
 [][] 
  []
 
@@ -1035,12 +1020,12 @@ Package fancyhdr Warning: \footskip is too small (0.0pt):
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
 [22]
-Overfull \hbox (265.0885pt too wide) in paragraph at lines 551--552
+Overfull \hbox (265.0885pt too wide) in paragraph at lines 499--500
 [][] 
  []
 
 
-Overfull \hbox (265.0885pt too wide) in paragraph at lines 562--563
+Overfull \hbox (265.0885pt too wide) in paragraph at lines 510--511
 [][] 
  []
 
@@ -1050,12 +1035,12 @@ Package fancyhdr Warning: \footskip is too small (0.0pt):
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
 [23]
-Overfull \hbox (265.0885pt too wide) in paragraph at lines 579--580
+Overfull \hbox (265.0885pt too wide) in paragraph at lines 527--528
 [][] 
  []
 
 
-Overfull \hbox (265.0885pt too wide) in paragraph at lines 590--591
+Overfull \hbox (265.0885pt too wide) in paragraph at lines 538--539
 [][] 
  []
 
@@ -1065,12 +1050,12 @@ Package fancyhdr Warning: \footskip is too small (0.0pt):
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
 [24]
-Overfull \hbox (265.0885pt too wide) in paragraph at lines 607--608
+Overfull \hbox (265.0885pt too wide) in paragraph at lines 555--556
 [][] 
  []
 
 
-Overfull \hbox (265.0885pt too wide) in paragraph at lines 618--619
+Overfull \hbox (265.0885pt too wide) in paragraph at lines 566--567
 [][] 
  []
 
@@ -1080,12 +1065,12 @@ Package fancyhdr Warning: \footskip is too small (0.0pt):
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
 [25]
-Overfull \hbox (265.0885pt too wide) in paragraph at lines 635--636
+Overfull \hbox (265.0885pt too wide) in paragraph at lines 583--584
 [][] 
  []
 
 
-Overfull \hbox (265.0885pt too wide) in paragraph at lines 646--647
+Overfull \hbox (265.0885pt too wide) in paragraph at lines 594--595
 [][] 
  []
 
@@ -1094,7 +1079,39 @@ Package fancyhdr Warning: \footskip is too small (0.0pt):
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[26] (./codebook.aux)
+[26]
+Overfull \hbox (265.0885pt too wide) in paragraph at lines 611--612
+[][] 
+ []
+
+
+Overfull \hbox (265.0885pt too wide) in paragraph at lines 622--623
+[][] 
+ []
+
+
+Package fancyhdr Warning: \footskip is too small (0.0pt): 
+(fancyhdr)                Make it at least 3.60004pt, for example:
+(fancyhdr)                \setlength{\footskip}{3.60004pt}.
+
+[27]
+Overfull \hbox (265.0885pt too wide) in paragraph at lines 639--640
+[][] 
+ []
+
+
+Overfull \hbox (265.0885pt too wide) in paragraph at lines 650--651
+[][] 
+ []
+
+
+Package fancyhdr Warning: \footskip is too small (0.0pt): 
+(fancyhdr)                Make it at least 3.60004pt, for example:
+(fancyhdr)                \setlength{\footskip}{3.60004pt}.
+
+[28
+
+] (./codebook.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2022/08/05>
@@ -1105,12 +1122,12 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
  ) 
 Here is how much of TeX's memory you used:
- 20976 strings out of 468168
- 460734 string characters out of 5432816
- 2308824 words of memory out of 5000000
- 49159 multiletter control sequences out of 15000+600000
+ 21024 strings out of 468168
+ 461492 string characters out of 5432816
+ 2349824 words of memory out of 5000000
+ 49198 multiletter control sequences out of 15000+600000
  629818 words of font info for 79 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 84i,12n,94p,438b,1731s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 84i,12n,94p,438b,1754s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on codebook.pdf (26 pages).
+Output written on codebook.pdf (28 pages).
